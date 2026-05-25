@@ -126,7 +126,7 @@ jobs:
         go-version: 1.21
 
     - name: Setup NuGet
-      uses: nuget/setup-nuget@b26b823c478ee115be5c9403e62c90b0bf943843
+      uses: nuget/setup-nuget@fd55a6f3b34392fa83fde1454582407d8c714123
       with:
         nuget-version: '5.x'
 
